@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rewards</title>
+
+  <!-- Pixel atualizado -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '746488571202569');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=746488571202569&ev=PageView&noscript=1"/>
+  </noscript>
+
+  <!-- CSS original -->
+  <link rel="stylesheet" href="https://lifeboostsecrets.online/rewards/css/style.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- Scripts originais -->
+  <script src="https://lifeboostsecrets.online/rewards/js/script.js"></script>
+
+  <!-- Ajuste para redirecionar ao final para vsl.html -->
+  <script>
+    document.addEventListener('click', function(e) {
+      if(e.target && e.target.matches('.btn-final, .btn-final *')) {
+        window.location.href = 'vsl.html';
+      }
+    });
+  </script>
+</body>
+</html>
